@@ -26,7 +26,7 @@ I'm **Shaï Chomette-Dugat** (`@Dontbyshai`), a French developer based in Auverg
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Grok_/_xAI-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok / xAI" />
   <img src="https://img.shields.io/badge/Cursor-111111?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Mistral_AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI" />
+  <img src="https://img.shields.io/badge/Codex-10A37F?style=for-the-badge" alt="Codex" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 </div>
