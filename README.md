@@ -6,7 +6,7 @@
 
 # <div style="display: flex; align-items: center; height: 50px; gap: 10px;">Welcome to my GitHub <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Smileys/Alien%20Monster.webp" alt="Alien Monster" style="height: 40px;"></div>
 
-I'm **Shaï Chomette-Dugat** (`@Dontbyshai`), a French developer based in Auvergne <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Flags/Flag%20France.webp" alt="Flag France" width="20" height="20" />, passionate about **web & mobile development**, **cybersecurity**, **AI**, and **crypto / market analysis**. I love designing, building, and shipping digital products from scratch.
+I'm **Shaï Chomette-Dugat** (`@Dontbyshai`), a French developer based in Auvergne <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Flags/Flag%20France.webp" alt="Flag France" width="20" height="20" />, passionate about **web & mobile development** (React Native / Expo, Xcode), **cybersecurity**, **AI**, and **crypto / market analysis**. I love designing, building, and shipping digital products from scratch.
 
 ## <div style="display: flex; align-items: center; height: 50px; gap: 10px;">What I'm working on <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Briefcase.webp" alt="Briefcase" style="height: 40px;"></div>
 
@@ -19,7 +19,7 @@ I'm **Shaï Chomette-Dugat** (`@Dontbyshai`), a French developer based in Auverg
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,swift,java,kotlin,cpp,react,astro,vue,html,css,nodejs,firebase,docker,linux,kali,git,github,vscode&theme=dark" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,swift,java,kotlin,c,cpp,php,bash,react,nextjs,astro,vue,tailwind,vite,html,css,nodejs,firebase,postgres,mysql,redis,nginx,docker,linux,kali,git,github,figma&perline=10&theme=dark" alt="My Skills" />
   </a>
 </div>
 
@@ -31,4 +31,4 @@ Feel free to reach out on any of these platforms:
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Incoming%20Envelope.webp" alt="Email" width="20" height="20" align="top" /> **Email**: [hello@shai.biz](mailto:hello@shai.biz)
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Briefcase.webp" alt="LinkedIn" width="20" height="20" align="top" /> **LinkedIn**: [Shaï Chomette-Dugat](https://www.linkedin.com/in/shai-chomette-dugat-276a542a0/)
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Smileys/Alien.webp" alt="X" width="20" height="20" align="top" /> **X (Twitter)**: [@Dontbyshai](https://x.com/Dontbyshai)
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Camera.webp" alt="Instagram" width="20" height="20" align="top" /> **Instagram**: [@dontbyshai](https://www.instagram.com/dontbyshai/)
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Mobile%20Phone.webp" alt="Instagram" width="20" height="20" align="top" /> **Instagram**: [@dontbyshai](https://www.instagram.com/dontbyshai/)
